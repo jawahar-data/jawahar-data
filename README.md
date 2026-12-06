@@ -1,91 +1,137 @@
-# Hi, I'm Jawahar 👋
+<div align="center">
 
-**Aspiring Data Engineer · B.Tech AI & Data Science (2024–2028)**
-📍 Tamil Nadu, India · 🎯 Targeting a Data Engineering internship (Japan / worldwide)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Jawahar%20R&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Aspiring%20Data%20Engineer%20%C2%B7%20AI%20%26%20Data%20Science%20Student&descAlignY=60&descSize=16" alt="Jawahar R"/>
 
-I build and ship production-style data pipelines rather than just studying them. I care about pipeline reliability, clean data modeling, and shipping fast, in that order of importance.
+I design and build production-style data pipelines, with a focus on reliability, tested transformations, and clean data modeling.<br/>
+Currently seeking a **Data Engineering internship** where those practices matter as much as delivery speed.
 
----
+<a href="https://www.linkedin.com/in/jawahar-r-2114a932b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:j26219096@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/kIIyfJWHR2"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<img src="https://komarev.com/ghpvc/?username=jawahar-data&label=Profile%20Views&color=2c5364&style=flat-square" alt="Profile views"/>
 
-## 🚀 Featured Projects
+</div>
 
-### [FlowMatrix: E-Commerce Data Pipeline + AWS Data Lake](https://github.com/jawahar-data/flowmatrix-pipeline)
-`Kafka` `PySpark` `dbt` `Airflow` `Great Expectations` `AWS S3` `Athena` `Terraform` `Streamlit`
+&nbsp;
 
-- End-to-end ELT pipeline (Kafka → PySpark → dbt → PostgreSQL) on the Olist dataset, modeled as a Rakuten Ichiba proxy
-- 1,247 streaming events → 7 dbt models → **34 automated data-quality tests (100% pass)**, orchestrated by a 6-task Airflow DAG in under 2 minutes
-- AWS data lake over **99,441 orders** with bronze / silver / gold layers, Terraform-provisioned S3, idempotent Athena SQL, and CI on every push
-- Cut data scanned for a revenue-by-state query from **~17.6 MB to under 1 KB** using a gold table
-- 🔗 [Live app](https://flowmarics.streamlit.app)
+## At a Glance
 
-### [CELESTIAL X: Satellite Fire-Event Association](https://github.com/jawahar-data/celestial-x-nasa)
-`Python` `Streamlit` `SQLite` `H3` `PyDeck` · NASA Space Apps 2026
+| | |
+|---|---|
+| **Education** | B.Tech, Artificial Intelligence & Data Science (2024 – 2028), Dhanalakshmi Srinivasan Engineering College · CGPA 8.5 |
+| **Focus** | Data pipelines, data lakes, cloud infrastructure, data quality |
+| **Looking for** | Data Engineering internship (India, Japan, and worldwide) |
+| **Languages** | Tamil (native) · English (advanced) · Japanese (beginner, preparing for JLPT N5) |
 
-- Built **FIRE-FUSE**, which groups NASA FIRMS MODIS/VIIRS hotspot detections into persistent fire events using H3 indexing, Haversine distance, and temporal matching
-- Interactive satellite map and fire-event view (team of 3)
-- 🔗 [Live app](https://celestial-x-nasa.streamlit.app)
+&nbsp;
 
-### Kisan-Sahayak: AI Agricultural Assistant
-`Python` `NLP` `Translation API` · AI For Bharat Hackathon (national level)
+## Featured Projects
 
-- Real-time crop prices and farming advice in Tamil and Hindi through an NLP translation pipeline
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### [FlowMatrix](https://github.com/jawahar-data/flowmatrix-pipeline)
+**E-Commerce Data Pipeline and AWS Data Lake**
 
-## 🛠️ Tech Stack
+An end-to-end ELT platform on the Olist dataset, modeled as a proxy for Rakuten Ichiba data.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+- Kafka → PySpark → dbt → PostgreSQL, orchestrated by a 6-task Airflow DAG with retries
+- 7 dbt models and **34 automated data-quality tests (100% pass)**
+- Bronze / silver / gold data lake over **99,441 orders** on S3 and Athena, provisioned with Terraform
+- Gold layer cut data scanned from **~17.6 MB to under 1 KB** for a revenue-by-state query
+- GitHub Actions CI on every push; dashboard served through a read-only, least-privilege IAM identity
 
-**Data Engineering:** ETL/ELT · Medallion Architecture · Data Modeling · Real-Time Processing · Great Expectations
-**AI/ML:** NLP · Machine Learning · Generative AI
+`Kafka` `PySpark` `dbt` `Airflow` `Great Expectations` `AWS` `Terraform` `Streamlit`
 
----
+[Live app](https://flowmarics.streamlit.app) · [Source](https://github.com/jawahar-data/flowmatrix-pipeline)
 
-## 📜 Certifications
+</td>
+<td width="50%" valign="top">
 
-- Harvard CS50: Introduction to Databases with SQL (edX)
-- IBM: Introduction to Data Engineering · Python for Data Science, AI & Development · Python Project for Data Engineering
-- Google Cloud Data Analytics Certificate
-- NPTEL (IIT Kharagpur): Computer Architecture & Organization
+### [Celestial X](https://github.com/jawahar-data/celestial-x-nasa)
+**Satellite Fire-Event Association** · NASA Space Apps 2026
 
-## 💼 Experience
+A spatiotemporal method (**FIRE-FUSE**) that groups NASA FIRMS hotspot detections into persistent fire events.
 
-- **Data Analytics Virtual Internship**: AICTE + EduSkills, supported by Google Cloud (2026)
-- **AI-ML Virtual Internship**: AICTE + EduSkills, supported by Google for Developers (2025); presented the Live City Pulse data pipeline at the AI For Bharat Hackathon
+- Combines MODIS and VIIRS detections
+- H3 spatial indexing, Haversine distance, and day-to-day temporal matching
+- Interactive satellite map and fire-event dashboard
+- Built in a team of three
 
-## 🧩 Problem Solving
+`Python` `H3` `SQLite` `Streamlit` `PyDeck`
 
-LeetCode: 130+ problems solved (Python, MySQL), 88% acceptance rate · [Profile](https://leetcode.com/u/kIIyfJWHR2)
+[Live app](https://celestial-x-nasa.streamlit.app) · [Source](https://github.com/jawahar-data/celestial-x-nasa)
 
-## 🌏 Languages
+&nbsp;
 
-Tamil (Native) · English (Advanced) · Japanese (Beginner, preparing for JLPT N5)
+### Kisan-Sahayak
+**AI Agricultural Assistant** · AI For Bharat Hackathon (national level)
 
----
+Real-time crop prices and farming advice in Tamil and Hindi through an NLP translation pipeline.
 
-## 📊 GitHub Stats
+`Python` `NLP` `Translation API`
 
-![Jawahar's GitHub stats](https://github-readme-stats.vercel.app/api?username=jawahar-data&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jawahar-data&layout=compact&theme=tokyonight)
+</td>
+</tr>
+</table>
 
----
+&nbsp;
 
-## 📫 Let's Connect
+## Technical Skills
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jawahar-r-2114a932b)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:j26219096@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kIIyfJWHR2)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,kafka,spark,airflow,aws,terraform,docker,githubactions,gcp,fastapi&perline=7" alt="Skills"/>
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL, JavaScript, HTML/CSS |
+| **Data Engineering** | Apache Kafka, PySpark, dbt, Apache Airflow, Great Expectations, ETL/ELT, Medallion Architecture, Data Modeling |
+| **Cloud and DevOps** | AWS (S3, Athena, IAM), Terraform, Docker, GitHub Actions, Google Cloud Platform |
+| **Serving** | FastAPI, REST API design, Streamlit |
+| **AI/ML** | NLP, Machine Learning, Generative AI |
+
+&nbsp;
+
+## Experience and Certifications
+
+**Virtual Internships**, AICTE and EduSkills
+- **Data Analytics**, supported by Google Cloud (2026, 8 weeks)
+- **AI-ML**, supported by Google for Developers (2025, 10 weeks). Presented the Live City Pulse data pipeline at the AI For Bharat Hackathon
+
+| Certification | Issuer |
+|---|---|
+| CS50: Introduction to Databases with SQL | Harvard University (edX) |
+| Introduction to Data Engineering | IBM / Coursera |
+| Python for Data Science, AI and Development | IBM / Coursera |
+| Python Project for Data Engineering | IBM / Coursera |
+| Google Cloud Data Analytics Certificate | Google Cloud |
+| Computer Architecture and Organization | NPTEL / IIT Kharagpur |
+
+&nbsp;
+
+## Problem Solving
+
+130+ LeetCode problems solved in Python and MySQL, with an 88% acceptance rate.
+
+&nbsp;
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jawahar-data&show_icons=true&theme=transparent&title_color=2c5364&icon_color=2c5364&text_color=586069&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawahar-data&layout=compact&theme=transparent&title_color=2c5364&text_color=586069&hide_border=true" alt="Top languages"/>
+
+</div>
+
+&nbsp;
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=90&section=footer" alt=""/>
+
+</div>
