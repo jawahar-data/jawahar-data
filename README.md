@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Jawahar%20R&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Aspiring%20Data%20Engineer%20%C2%B7%20AI%20%26%20Data%20Science%20Student&descAlignY=60&descSize=16" alt="Jawahar R"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" alt=""/>
+
+# Jawahar R
+
+### Aspiring Data Engineer · AI & Data Science Student
 
 I design and build production-style data pipelines, with a focus on reliability, tested transformations, and clean data modeling.<br/>
 Currently seeking a **Data Engineering internship** where those practices matter as much as delivery speed.
@@ -123,8 +127,10 @@ Real-time crop prices and farming advice in Tamil and Hindi through an NLP trans
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jawahar-data&show_icons=true&theme=transparent&title_color=2c5364&icon_color=2c5364&text_color=586069&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawahar-data&layout=compact&theme=transparent&title_color=2c5364&text_color=586069&hide_border=true" alt="Top languages"/>
+<img src="https://img.shields.io/github/followers/jawahar-data?label=Followers&style=for-the-badge&logo=github&color=2c5364" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/jawahar-data/flowmatrix-pipeline?label=FlowMatrix%20Stars&style=for-the-badge&logo=github&color=2c5364" alt="FlowMatrix stars"/>
+<img src="https://img.shields.io/github/stars/jawahar-data/celestial-x-nasa?label=Celestial%20X%20Stars&style=for-the-badge&logo=github&color=2c5364" alt="Celestial X stars"/>
+<img src="https://img.shields.io/github/last-commit/jawahar-data/flowmatrix-pipeline?label=Last%20Commit&style=for-the-badge&color=2c5364" alt="Last commit"/>
 
 </div>
 
