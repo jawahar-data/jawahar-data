@@ -1,115 +1,200 @@
-<h1 align="center">Jawahar R</h1>
+\<!-- PROFILE HEADER -->
 
-<p align="center">
-  <b>Data Engineering Student</b> · B.Tech Artificial Intelligence & Data Science<br/>
-  Dhanalakshmi Srinivasan Engineering College, Perambalur, Tamil Nadu
-</p>
+\<div align="center">
 
-<p align="center">
-  I build and ship data pipelines: ingestion, transformation, orchestration, validation, and serving,<br/>
-  with a focus on reliability and clean data modeling.
-</p>
+\<img src="./assets/profile.webp" width="160" style="border-radius: 50%;" alt="Jawahar R"/>
 
-<p align="center">
-  <a href="https://jawahar-portfolio-theta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-brightgreen?style=flat-square&logo=vercel" /></a>
-  <a href="https://flowmarics.streamlit.app"><img src="https://img.shields.io/badge/FlowMatrix-Live%20Dashboard-blue?style=flat-square&logo=streamlit" /></a>
-  <a href="https://celestial-x-nasa.streamlit.app"><img src="https://img.shields.io/badge/CELESTIAL%20X-Live%20App-orange?style=flat-square&logo=streamlit" /></a>
-  <a href="https://linkedin.com/in/jawahar-r-2114a932b"><img src="https://img.shields.io/badge/LinkedIn-Jawahar%20R-0A66C2?style=flat-square&logo=linkedin" /></a>
-  <a href="mailto:j26219096@gmail.com"><img src="https://img.shields.io/badge/Email-j26219096%40gmail.com-red?style=flat-square&logo=gmail" /></a>
-</p>
+# Hi, I'm Jawahar R 👋
 
----
+### Aspiring Data Engineer | AI & Data Science Student
 
-## Featured Project: [FlowMatrix](https://github.com/jawahar-data/flowmatrix-pipeline)
+Building reliable data pipelines, transforming raw data into insights, and exploring scalable data engineering solutions.
 
-An end-to-end e-commerce data pipeline modeled on the public Olist dataset as a proxy for Rakuten Ichiba. It combines a streaming ELT pipeline with an AWS data lake, and serves a [live Streamlit dashboard](https://flowmarics.streamlit.app).
+\<br/>
 
-| | |
-|---|---|
-| **Orders in the AWS lake** | 99,441 (Olist), with order counts reconciled across bronze and silver |
-| **Streaming run** | 1,247 events through Kafka and PySpark |
-| **Transformation** | 7 dbt models, 34 automated data-quality tests (100% passing) |
-| **Orchestration** | 6-task Airflow DAG with retry logic, under 2 minutes end to end |
-| **Query efficiency** | ~17.6 MB scanned on raw CSVs vs. under 1 KB on a gold table |
+\<a href="[https://github.com/jawahar-data](https://github.com/jawahar-data)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-jawahar--data-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-jawahar--data-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/jawahar-r-2114a932b/](https://www.linkedin.com/in/jawahar-r-2114a932b/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+\</a>
+\<a href="mailto\:j26219096\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
-**How it fits together**
-
-- **Streaming path:** Kafka → PySpark → dbt → PostgreSQL, orchestrated by Airflow and validated with Great Expectations. Runs locally with Docker.
-- **Lake path:** S3 bronze (raw CSV) → silver (typed Parquet) → gold (pre-aggregated), built with idempotent Athena SQL, provisioned with Terraform, and checked by GitHub Actions on every push.
-- **Serving:** the Streamlit dashboard reads the gold layer through a least-privilege, read-only IAM identity.
+\</div>
 
 ---
 
-## Featured Project: [CELESTIAL X](https://github.com/jawahar-data/celestial-x-nasa)
+## 👨‍💻 About Me
 
-Built with a team of three for the **NASA Space Apps Challenge 2026** (Virudhunagar local event), on the challenge of harmonizing historical and recent satellite-based fire hotspots. [Live app](https://celestial-x-nasa.streamlit.app)
+I'm a B.Tech Artificial Intelligence & Data Science student passionate about **Data Engineering, Cloud Technologies, and Analytics**.
 
-A satellite can detect the same ongoing fire on many days. Counting every detection as a new fire overstates fire activity, so CELESTIAL X treats it as an entity-resolution problem: deciding which observations belong to the same fire.
+I enjoy building practical projects that go beyond tutorials, focusing on real-world data workflows, automation, and scalable infrastructure.
 
-- **FIRE-FUSE:** a spatiotemporal method that groups NASA FIRMS MODIS and VIIRS hotspot detections into persistent fire events, using H3 spatial indexing to find nearby candidates, Haversine distance to compare them, and day-to-day temporal matching to link them.
-- **App:** a Streamlit interface with an interactive satellite map and a fire-event view.
-- **Stack:** Python, Streamlit, SQLite, H3, PyDeck, NASA FIRMS data.
-
-Satellite detections are not confirmed ground-level fires, so the event grouping is an analytical estimate.
-
----
-
-## Other Projects
-
-- **[Weather ETL Dashboard](https://github.com/jawahar-data/weather-etl-dashboard)**: client-side ETL pulling live weather and AQI data for 5 global cities, with no backend. [Live](https://jawahar-data.github.io/weather-etl-dashboard/)
-- **[Kisan Sahayak](https://github.com/jawahar-data/Kisan-Sahayak)**: multilingual AI agricultural assistant (Tamil, Hindi, English) delivering crop prices and farming advice. Built for the national AI For Bharat Hackathon.
-- **[Real-Time 3D Asset Pipeline](https://github.com/jawahar-data/Real-Time-3D-Asset-Data-Pipeline-Serving-API)**: FastAPI serving layer with thread-safe caching for binary 3D assets. [Live](https://jawahar-data.github.io/Real-Time-3D-Asset-Data-Pipeline-Serving-API/)
+- 🔭 Currently building end-to-end data engineering pipelines.
+- 🌱 Learning advanced PySpark, AWS, Apache Kafka, and Data Modeling.
+- ⚙️ Interested in ETL/ELT, Data Lakes, Cloud Infrastructure, and Distributed Systems.
+- 💡 Exploring how AI and data engineering can solve real-world problems.
+- 🎯 Career Goal: Become a Data Engineer and build impactful data platforms.
+- 🌏 Open to international opportunities and Data Engineering internships.
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-| | |
-|---|---|
-| **Languages** | Python, SQL, JavaScript |
-| **Data engineering** | Apache Kafka, PySpark, Apache Airflow, dbt, Great Expectations |
-| **Cloud and infrastructure** | AWS (S3, Athena, IAM), Terraform, Docker, GitHub Actions, PostgreSQL (Neon) |
-| **Geospatial** | H3 spatial indexing, PyDeck |
-| **Serving** | FastAPI, Streamlit |
+### Programming Languages
 
----
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
+\</p>
 
-## Experience
+### Data Engineering & Processing
 
-- **Data Analytics Virtual Internship**: AICTE + EduSkills, supported by Google Cloud (Jun to Aug 2026, 8 weeks)
-- **AI-ML Virtual Internship**: AICTE + EduSkills, supported by Google for Developers (Oct to Dec 2025, 10 weeks)
+\<p>
+\<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge\&logo=apacheairflow\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge\&logo=dbt\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Great_Expectations-FFFFFF?style=for-the-badge&logoColor=black](https://img.shields.io/badge/Great_Expectations-FFFFFF?style=for-the-badge\&logoColor=black)"/>
+\</p>
 
----
+### Cloud, Databases & DevOps
 
-## Certifications
+\<p>
+\<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge\&logo=amazons3\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Amazon_Athena-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/Amazon_Athena-8C4FFF?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge\&logo=terraform\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)"/>
+\</p>
 
-| Credential | Issuer |
-|---|---|
-| CS50: Introduction to Databases with SQL | Harvard University (edX) |
-| Google Cloud Data Analytics Certificate | Google Cloud |
-| Python Project for Data Engineering | IBM / Coursera |
-| Python for Data Science, AI & Development | IBM / Coursera |
-| Introduction to Data Engineering | IBM / Coursera |
-| Computer Architecture & Organization | NPTEL / IIT Kharagpur |
-| AWS Cloud Practitioner Essentials (training course) | Amazon Web Services |
+### Frameworks & Visualization
 
----
-
-## Currently
-
-- Working through the IBM Data Engineering Professional Certificate
-- Practicing data structures and algorithms on LeetCode
-
----
-
-## Seeking
-
-Data Engineering internships, remote or hybrid, where I can work on real pipelines and data infrastructure. Open to Summer and Fall 2027 roles.
+\<p>
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\</p>
 
 ---
 
-<p align="center">
-  <a href="https://jawahar-portfolio-theta.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/jawahar-r-2114a932b">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:j26219096@gmail.com">Email</a>
-</p>
+## 🚀 Featured Projects
+
+### 1. FlowMatrix – E-Commerce Data Engineering Pipeline
+
+**Technologies:** Python | Kafka | PySpark | dbt | Airflow | PostgreSQL | AWS | Terraform
+
+An end-to-end e-commerce data engineering platform inspired by large-scale marketplace architectures.
+
+- Built a Kafka → PySpark → dbt → PostgreSQL pipeline.
+- Developed 7 dbt models and 34 automated data-quality tests.
+- Orchestrated workflows using a 6-task Apache Airflow DAG.
+- Implemented an AWS S3 data lake with Bronze, Silver, and Gold layers.
+- Used Terraform for infrastructure provisioning.
+- Integrated GitHub Actions for automated validation.
+- Connected a Streamlit dashboard to the Gold data layer.
+
+🔗 [Live Dashboard](https://flowmarics.streamlit.app/) | [GitHub Repository](https://github.com/jawahar-data/flowmatrix-pipeline)
+
+### 2. Celestial X – Satellite Fire Event Association
+
+**Technologies:** Python | NASA FIRMS | H3 | Streamlit | SQLite | PyDeck
+
+A satellite-based fire-monitoring solution developed for NASA Space Apps Challenge 2026.
+
+- Built FIRE-FUSE, a spatiotemporal fire-event association method.
+- Combined NASA FIRMS MODIS and VIIRS hotspot detections.
+- Applied H3 spatial indexing and Haversine distance calculations.
+- Developed an interactive satellite map and fire-event dashboard.
+
+🔗 [Live Application](https://celestial-x-nasa.streamlit.app/) | [GitHub Repository](https://github.com/jawahar-data/celestial-x-nasa)
+
+### 3. Kisan-Sahayak – AI Agricultural Assistant
+
+**Technologies:** Python | NLP | Translation API
+
+An AI-powered agricultural assistant designed to make farming information more accessible.
+
+- Provides crop-price information and farming assistance.
+- Focuses on Tamil and Hindi language accessibility.
+- Uses an NLP-based translation pipeline.
+- Developed for the AI For Bharat Hackathon.
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=jawahar-data&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=jawahar-data\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jawahar-data&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jawahar-data\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=jawahar-data&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jawahar-data\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🧠 Problem Solving
+
+**LeetCode**
+
+- 130+ problems solved.
+- 88% acceptance rate.
+- Practicing Python and MySQL.
+- Focus areas: Arrays, Hash Tables, Two Pointers, Trees, and SQL.
+
+🔗 [Visit My LeetCode Profile](https://leetcode.com/u/kIIyfJWHR2/)
+
+---
+
+## 🎓 Certifications & Learning
+
+- Harvard University – CS50: Introduction to Databases with SQL.
+- IBM – Introduction to Data Engineering.
+- IBM – Python for Data Science, AI & Development.
+- IBM – Python Project for Data Engineering.
+- Google Cloud – Data Analytics Certificate.
+- NPTEL / IIT Kharagpur – Computer Architecture & Organization.
+
+---
+
+## 🎓 Education
+
+**B.Tech – Artificial Intelligence & Data Science**
+
+Dhanalakshmi Srinivasan Engineering College (Autonomous)
+2024 – 2028 | CGPA: 8.5 (through 4th semester)
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with developers, data engineers, recruiters, and technology enthusiasts.
+
+Whether it's discussing data engineering, collaborating on projects, or exploring new opportunities, feel free to reach out!
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/jawahar-r-2114a932b/](https://www.linkedin.com/in/jawahar-r-2114a932b/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Jawahar_R-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Jawahar_R-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
+
+\<a href="[https://github.com/jawahar-data](https://github.com/jawahar-data)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/> \</a>
+
+\<a href="mailto\:j26219096\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-j26219096%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-j26219096%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+### "Turning Data into Insights, and Ideas into Engineering Solutions." 🚀
+
+\</div>
